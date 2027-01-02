@@ -87,7 +87,7 @@ dependencies {
     }
     implementation 'com.google.mlkit:genai-prompt:1.0.0'
     implementation 'com.google.zxing:core:3.5.3'
-    implementation 'androidx.core:core:1.9.0'
+    implementation 'androidx.core:core:1.20.0'
     if (hasSamsung) implementation files(sdkFile)
     implementation 'org.jetbrains.kotlinx:kotlinx-coroutines-android:1.9.0'
     implementation 'org.jetbrains.kotlin:kotlin-parcelize-runtime:2.2.10'
