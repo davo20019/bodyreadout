@@ -91,7 +91,7 @@ dependencies {
     if (hasSamsung) implementation files(sdkFile)
     implementation 'org.jetbrains.kotlinx:kotlinx-coroutines-android:1.9.0'
     implementation 'org.jetbrains.kotlin:kotlin-parcelize-runtime:2.2.10'
-    implementation 'com.google.code.gson:gson:2.11.0'
+    implementation 'com.google.code.gson:gson:2.15.0'
     implementation 'androidx.wear:wear-remote-interactions:1.2.0'
     implementation 'com.google.ai.edge.litert:litert:1.4.0' }
 
